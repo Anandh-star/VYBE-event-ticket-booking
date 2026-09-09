@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VYBE - Find Your VYBE. Book Your Moment.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <h1 class="logo-text">VYBE</h1>
+        <nav class="main-nav">
+            <ul class="nav-list">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#events" class="nav-link">Events</a></li>
+                <li><a href="#booking" class="nav-link">Booking</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        
+        <!-- HERO -->
+        <section id="home" class="hero-section">
+            <h2 class="hero-title">YOUR NEXT <span class="gradient-text">UNFORGETTABLE</span><br>MOMENT STARTS HERE.</h2>
+            <p class="hero-subtitle">Discover movies, concerts and live experiences happening around you.</p>
+            <div class="hero-actions">
+                <a href="#events" class="btn btn-primary">Explore Events</a>
+            </div>
+        </section>
+
+        <!-- EVENTS -->
+        <section id="events" class="events-section">
+            <h2 class="section-title">Discover Events</h2>
+            <p class="section-subtitle">Trending experiences handpicked for you.</p>
+            
+            <!-- Filters -->
+            <nav class="filter-nav">
+                <ul class="filter-list">
+                    <li><button type="button" class="filter-btn active" data-category="all">ALL</button></li>
+                    <li><button type="button" class="filter-btn" data-category="movies">MOVIES</button></li>
+                    <li><button type="button" class="filter-btn" data-category="concerts">CONCERTS</button></li>
+                    <li><button type="button" class="filter-btn" data-category="sports">SPORTS</button></li>
+                    <li><button type="button" class="filter-btn" data-category="entertainment">ENTERTAINMENT</button></li>
+                </ul>
+            </nav>
+
+            <div class="events-grid" id="eventsGrid">
+                
+                <!-- Event 1 -->
+                <article class="event-card" data-category="concerts">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1540039155732-d6741401a5ee?q=80&w=800&auto=format&fit=crop" alt="Neon Symphony" class="card-image">
+                        <span class="event-category-badge concerts-badge">Concerts</span>
+                    </div>
+                    <div class="event-info">
+                        <h3 class="event-title">Neon Symphony Orchestra</h3>
+                        <p class="event-date-loc">📅 Oct 24, 2024 | 📍 The Grand Apollo</p>
+                        
+                        <!-- Toggle Details UI -->
+                        <button class="toggle-details-btn">Show Details <span>▼</span></button>
+                        <div class="event-details-content">
+                            <div class="detail-item"><span>Venue:</span> Main Hall</div>
+                            <div class="detail-item"><span>Time:</span> 19:30 - 22:00</div>
+                            <div class="detail-item"><span>Price:</span> $120</div>
+                        </div>
+
+                        <button type="button" class="btn btn-primary book-btn" data-event-val="neon-symphony">Book Ticket</button>
+                    </div>
+                </article>
+
+                <!-- Event 2 -->
+                <article class="event-card" data-category="movies">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?q=80&w=800&auto=format&fit=crop" alt="Cyberpunk" class="card-image">
+                        <span class="event-category-badge movies-badge">Movies</span>
+                    </div>
+                    <div class="event-info">
+                        <h3 class="event-title">Cyberpunk 2099</h3>
+                        <p class="event-date-loc">📅 Nov 02, 2024 | 📍 Starlight IMAX</p>
+                        
+                        <button class="toggle-details-btn">Show Details <span>▼</span></button>
+                        <div class="event-details-content">
+                            <div class="detail-item"><span>Venue:</span> Screen 1</div>
+                            <div class="detail-item"><span>Time:</span> 21:00 - 23:45</div>
+                            <div class="detail-item"><span>Price:</span> $25</div>
+                        </div>
+
+                        <button type="button" class="btn btn-primary book-btn" data-event-val="cyberpunk">Book Ticket</button>
+                    </div>
+                </article>
+
+                <!-- Event 3 -->
+                <article class="event-card" data-category="sports">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=800&auto=format&fit=crop" alt="Basketball" class="card-image">
+                        <span class="event-category-badge sports-badge">Sports</span>
+                    </div>
+                    <div class="event-info">
+                        <h3 class="event-title">Pro Basketball Finals</h3>
+                        <p class="event-date-loc">📅 Nov 15, 2024 | 📍 Metro City Arena</p>
+                        
+                        <button class="toggle-details-btn">Show Details <span>▼</span></button>
+                        <div class="event-details-content">
+                            <div class="detail-item"><span>Venue:</span> Center Court</div>
+                            <div class="detail-item"><span>Time:</span> 18:00 - 21:00</div>
+                            <div class="detail-item"><span>Price:</span> $85</div>
+                        </div>
+
+                        <button type="button" class="btn btn-primary book-btn" data-event-val="basketball">Book Ticket</button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- BOOKING -->
+        <section id="booking" class="booking-section">
+            <div class="booking-container glass-panel">
+                <h2 class="section-title">Book Your Experience</h2>
+                <p class="section-subtitle">Secure your spot at the next big event.</p>
+                
+                <form id="bookingForm" class="booking-form" novalidate>
+                    
+                    <div class="form-group">
+                        <label for="fullName" class="form-label">Full Name</label>
+                        <input type="text" id="fullName" class="form-input" placeholder="Enter your full name">
+                        <span class="error-text" id="err-fullName">Please enter your full name.</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" id="email" class="form-input" placeholder="Enter your email address">
+                        <span class="error-text" id="err-email">Please enter a valid email address.</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="eventSelection" class="form-label">Event Selection</label>
+                        <select id="eventSelection" class="form-input select-input">
+                            <option value="">-- Choose an Event --</option>
+                            <option value="neon-symphony">Neon Symphony Orchestra</option>
+                            <option value="cyberpunk">Cyberpunk 2099</option>
+                            <option value="basketball">Pro Basketball Finals</option>
+                        </select>
+                        <span class="error-text" id="err-event">Please select an event.</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Ticket Count</label>
+                        <!-- Custom Ticket Counter UI -->
+                        <div class="ticket-counter">
+                            <button type="button" class="counter-btn" id="btn-minus">−</button>
+                            <input type="number" id="ticketCount" class="counter-input" value="1" min="1" max="10" readonly>
+                            <button type="button" class="counter-btn" id="btn-plus">+</button>
+                        </div>
+                        <span class="error-text" id="err-tickets">Please enter a valid number of tickets.</span>
+                    </div>
+
+                    <button type="submit" class="btn btn-submit">Confirm Booking</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- SUCCESS NOTIFICATION MODAL -->
+    <div id="successModal" class="modal-overlay hidden">
+        <div class="modal-content glass-panel">
+            <div class="success-icon">✓</div>
+            <h2>BOOKING CONFIRMED</h2>
+            <p>Your tickets have been successfully reserved.</p>
+            <p class="demo-notice">This is a front-end demo. No real payment has been processed.</p>
+            <button type="button" class="btn btn-primary" id="closeModalBtn">Close</button>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <p>&copy; 2024 VYBE IT Solutions. All rights reserved.</p>
+    </footer>
+
+    <!-- LEVEL 4 JAVASCRIPT -->
+    <script src="script.js"></script>
+</body>
+</html>
