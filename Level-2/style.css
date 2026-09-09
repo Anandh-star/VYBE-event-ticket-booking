@@ -1,0 +1,336 @@
+/* =========================================
+   1. CSS VARIABLES (VYBE Design System)
+   ========================================= */
+:root {
+    /* Color Palette */
+    --midnight: #080A12;
+    --deep-navy: #101426;
+    --purple: #7C3AED;
+    --electric-violet: #8B5CF6;
+    --coral: #FB7185;
+    --cyan: #22D3EE;
+    --white: #F8FAFC;
+    --muted: #94A3B8;
+
+    /* Gradients & Glass */
+    --gradient-primary: linear-gradient(135deg, var(--purple), var(--electric-violet));
+    --gradient-text: linear-gradient(to right, var(--cyan), var(--electric-violet));
+    --glass-bg: rgba(16, 20, 38, 0.6);
+    --glass-border: rgba(248, 250, 252, 0.08);
+    
+    /* Typography */
+    --font-main: 'Outfit', sans-serif;
+}
+
+/* =========================================
+   2. GLOBAL RESET & TYPOGRAPHY
+   ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--midnight);
+    color: var(--white);
+    font-family: var(--font-main);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* =========================================
+   3. HEADER & NAVIGATION
+   ========================================= */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    background: rgba(8, 10, 18, 0.85);
+    backdrop-filter: blur(12px); /* Glassmorphism */
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.logo-text {
+    font-size: 2rem;
+    color: var(--white);
+    letter-spacing: 2px;
+}
+
+.nav-list {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-link {
+    color: var(--muted);
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--cyan);
+}
+
+/* =========================================
+   4. BUTTONS & UI COMPONENTS
+   ========================================= */
+.btn {
+    padding: 0.8rem 1.8rem;
+    border-radius: 50px; /* Pill shape */
+    border: none;
+    font-family: var(--font-main);
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: var(--gradient-primary);
+    color: var(--white);
+    box-shadow: 0 4px 15px rgba(124, 58, 237, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(124, 58, 237, 0.5);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--white);
+    border: 1px solid var(--glass-border);
+}
+
+.btn-secondary:hover {
+    border-color: var(--cyan);
+    color: var(--cyan);
+}
+
+/* =========================================
+   5. HERO SECTION
+   ========================================= */
+.hero-section {
+    padding: 8rem 5%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.hero-title {
+    font-size: 4rem;
+    line-height: 1.1;
+}
+
+.gradient-text {
+    background: var(--gradient-text);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    color: var(--muted);
+    max-width: 600px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+/* =========================================
+   6. EVENTS SECTION & CARDS
+   ========================================= */
+.events-section {
+    padding: 5rem 5%;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: var(--muted);
+    margin-bottom: 3rem;
+}
+
+/* Filter Chips */
+.filter-list {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background: var(--deep-navy);
+    color: var(--muted);
+    border: 1px solid var(--glass-border);
+    padding: 0.5rem 1.2rem;
+    border-radius: 20px;
+    font-family: var(--font-main);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover, .filter-btn.active {
+    background: rgba(34, 211, 238, 0.1);
+    color: var(--cyan);
+    border-color: var(--cyan);
+}
+
+/* CSS Grid for Cards */
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.event-card {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.event-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border-color: rgba(124, 58, 237, 0.3);
+}
+
+.event-category-badge {
+    display: inline-block;
+    font-size: 0.8rem;
+    color: var(--coral);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.5rem;
+}
+
+.event-title {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.event-date, .event-location {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+}
+
+.book-btn {
+    width: 100%;
+    margin-top: 1.5rem;
+}
+
+/* =========================================
+   7. BOOKING & FORMS
+   ========================================= */
+.booking-section {
+    padding: 5rem 5%;
+    display: flex;
+    justify-content: center;
+}
+
+.glass-panel {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 24px;
+    padding: 3rem;
+    width: 100%;
+    max-width: 600px;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--white);
+    font-size: 0.9rem;
+}
+
+.form-input {
+    width: 100%;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--glass-border);
+    border-radius: 8px;
+    color: var(--white);
+    font-family: var(--font-main);
+    transition: border-color 0.3s ease;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: var(--cyan);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.btn-submit {
+    width: 100%;
+    background: var(--cyan);
+    color: var(--midnight);
+    margin-top: 1rem;
+}
+
+.btn-submit:hover {
+    background: var(--white);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(34, 211, 238, 0.4);
+}
+
+/* =========================================
+   8. FOOTER & CONTACT
+   ========================================= */
+.contact-section {
+    padding: 4rem 5%;
+    text-align: center;
+}
+
+.contact-link {
+    color: var(--cyan);
+}
+
+.site-footer {
+    padding: 2rem 5%;
+    text-align: center;
+    border-top: 1px solid var(--glass-border);
+    color: var(--muted);
+    font-size: 0.9rem;
+}
