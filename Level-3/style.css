@@ -1,0 +1,335 @@
+/* =========================================
+   1. CSS VARIABLES (VYBE Design System)
+   ========================================= */
+:root {
+    --midnight: #080A12;
+    --deep-navy: #101426;
+    --purple: #7C3AED;
+    --electric-violet: #8B5CF6;
+    --coral: #FB7185;
+    --cyan: #22D3EE;
+    --white: #F8FAFC;
+    --muted: #94A3B8;
+
+    --gradient-primary: linear-gradient(135deg, var(--purple), var(--electric-violet));
+    --gradient-text: linear-gradient(to right, var(--cyan), var(--electric-violet));
+    
+    --glass-bg: rgba(16, 20, 38, 0.6);
+    --glass-border: rgba(248, 250, 252, 0.08);
+    --glass-card: rgba(255, 255, 255, 0.03);
+    
+    --font-main: 'Outfit', sans-serif;
+    --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.5);
+    --shadow-glow: 0 0 20px rgba(124, 58, 237, 0.3);
+}
+
+/* =========================================
+   2. GLOBAL RESET & TYPOGRAPHY
+   ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--midnight);
+    color: var(--white);
+    font-family: var(--font-main);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+ul { list-style: none; }
+a { text-decoration: none; color: inherit; }
+
+/* =========================================
+   3. HEADER & NAVIGATION
+   ========================================= */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    background: rgba(8, 10, 18, 0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.logo-text {
+    font-size: 2rem;
+    color: var(--white);
+    letter-spacing: 2px;
+}
+
+.nav-list {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-link {
+    color: var(--muted);
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover { color: var(--cyan); }
+
+/* =========================================
+   4. BUTTONS & UI COMPONENTS
+   ========================================= */
+.btn {
+    padding: 0.8rem 1.8rem;
+    border-radius: 50px;
+    border: none;
+    font-family: var(--font-main);
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: var(--gradient-primary);
+    color: var(--white);
+    box-shadow: 0 4px 15px rgba(124, 58, 237, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(124, 58, 237, 0.5);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--white);
+    border: 1px solid var(--glass-border);
+}
+
+.btn-secondary:hover {
+    border-color: var(--cyan);
+    color: var(--cyan);
+}
+
+/* =========================================
+   5. HERO SECTION
+   ========================================= */
+.hero-section {
+    padding: 8rem 5%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.hero-title { font-size: 4rem; line-height: 1.1; }
+
+.gradient-text {
+    background: var(--gradient-text);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    color: var(--muted);
+    max-width: 600px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+/* =========================================
+   6. EVENTS SECTION & ENHANCED CARDS
+   ========================================= */
+.events-section { padding: 5rem 5%; }
+.section-title { font-size: 2.5rem; text-align: center; margin-bottom: 0.5rem; }
+.section-subtitle { text-align: center; color: var(--muted); margin-bottom: 3rem; }
+
+/* Filter Chips */
+.filter-list {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background: var(--deep-navy);
+    color: var(--muted);
+    border: 1px solid var(--glass-border);
+    padding: 0.5rem 1.2rem;
+    border-radius: 20px;
+    font-family: var(--font-main);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover, .filter-btn.active {
+    background: rgba(34, 211, 238, 0.1);
+    color: var(--cyan);
+    border-color: var(--cyan);
+}
+
+/* Event Cards Grid */
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+}
+
+/* Reusable Card Structure */
+.event-card {
+    background: var(--glass-card);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    overflow: hidden; /* Keeps zoomed image inside */
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease;
+}
+
+/* Hover Effects */
+.event-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-soft), var(--shadow-glow);
+    border-color: rgba(124, 58, 237, 0.4);
+}
+
+.event-card:hover .card-image {
+    transform: scale(1.08); /* Image Zoom effect */
+}
+
+/* Image Wrapper */
+.card-image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+/* Badges */
+.event-category-badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    padding: 0.4rem 1rem;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.concerts-badge { background: rgba(124, 58, 237, 0.85); color: #fff; }
+.movies-badge { background: rgba(34, 211, 238, 0.85); color: #080A12; }
+.sports-badge { background: rgba(251, 113, 133, 0.85); color: #fff; }
+.entertainment-badge { background: rgba(248, 250, 252, 0.85); color: #080A12; }
+
+/* Event Information Layout */
+.event-info {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.event-title {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+    color: var(--white);
+}
+
+.event-date-loc {
+    color: var(--cyan);
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+/* New Event Details Section */
+.event-details {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.detail-item {
+    font-size: 0.85rem;
+    color: var(--white);
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    padding-bottom: 0.3rem;
+}
+
+.detail-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.detail-item span {
+    color: var(--muted);
+}
+
+.book-btn {
+    width: 100%;
+    margin-top: auto; /* Pushes button to bottom if cards vary in height */
+}
+
+/* =========================================
+   7. BOOKING & FORMS
+   ========================================= */
+.booking-section { padding: 5rem 5%; display: flex; justify-content: center; }
+.glass-panel {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 24px;
+    padding: 3rem;
+    width: 100%;
+    max-width: 600px;
+}
+.form-group { margin-bottom: 1.5rem; }
+.form-label { display: block; margin-bottom: 0.5rem; color: var(--white); font-size: 0.9rem; }
+.form-input {
+    width: 100%; padding: 1rem; background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--glass-border); border-radius: 8px; color: var(--white);
+    font-family: var(--font-main); transition: border-color 0.3s ease;
+}
+.form-input:focus { outline: none; border-color: var(--cyan); background: rgba(255, 255, 255, 0.08); }
+.btn-submit { width: 100%; background: var(--cyan); color: var(--midnight); margin-top: 1rem; }
+.btn-submit:hover { background: var(--white); transform: translateY(-2px); box-shadow: 0 4px 15px rgba(34, 211, 238, 0.4); }
+
+/* =========================================
+   8. FOOTER & CONTACT
+   ========================================= */
+.contact-section { padding: 4rem 5%; text-align: center; }
+.contact-link { color: var(--cyan); }
+.site-footer { padding: 2rem 5%; text-align: center; border-top: 1px solid var(--glass-border); color: var(--muted); font-size: 0.9rem; }

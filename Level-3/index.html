@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VYBE - Find Your VYBE. Book Your Moment.</title>
+    
+    <!-- Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Level 3 Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="site-header">
+        <h1 class="logo-text">VYBE</h1>
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul class="nav-list">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#events" class="nav-link">Events</a></li>
+                <li><a href="#booking" class="nav-link">Booking</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT AREA -->
+    <main class="main-content">
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <h2 class="hero-title">YOUR NEXT <span class="gradient-text">UNFORGETTABLE</span><br>MOMENT STARTS HERE.</h2>
+            <p class="hero-subtitle">Discover movies, concerts and live experiences happening around you.</p>
+            <div class="hero-actions">
+                <button type="button" class="btn btn-primary">Explore Events</button>
+                <button type="button" class="btn btn-secondary">How It Works</button>
+            </div>
+        </section>
+
+        <!-- Event Listing Section -->
+        <section id="events" class="events-section">
+            <h2 class="section-title">Discover Events</h2>
+            <p class="section-subtitle">Trending experiences handpicked for you.</p>
+            
+            <!-- Category Filters -->
+            <nav class="filter-nav" aria-label="Event Categories">
+                <ul class="filter-list">
+                    <li><button type="button" class="filter-btn active" data-category="all">ALL</button></li>
+                    <li><button type="button" class="filter-btn" data-category="movies">MOVIES</button></li>
+                    <li><button type="button" class="filter-btn" data-category="concerts">CONCERTS</button></li>
+                    <li><button type="button" class="filter-btn" data-category="sports">SPORTS</button></li>
+                    <li><button type="button" class="filter-btn" data-category="entertainment">ENTERTAINMENT</button></li>
+                </ul>
+            </nav>
+
+            <!-- Event Cards Grid -->
+            <div class="events-grid">
+                
+                <!-- Event Card 1 -->
+                <article class="event-card" data-category="concerts">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1540039155732-d6741401a5ee?q=80&w=800&auto=format&fit=crop" alt="Neon Symphony Orchestra" class="card-image">
+                        <span class="event-category-badge concerts-badge">Concerts</span>
+                    </div>
+                    <div class="event-info">
+                        <h3 class="event-title">Neon Symphony Orchestra</h3>
+                        <p class="event-date-loc">📅 Oct 24, 2024 | 📍 The Grand Apollo</p>
+                        <div class="event-details">
+                            <div class="detail-item"><span>Venue:</span> Main Hall</div>
+                            <div class="detail-item"><span>Time:</span> 19:30 - 22:00</div>
+                            <div class="detail-item"><span>Price:</span> $120</div>
+                        </div>
+                        <button type="button" class="btn btn-primary book-btn">Book Ticket</button>
+                    </div>
+                </article>
+
+                <!-- Event Card 2 -->
+                <article class="event-card" data-category="movies">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?q=80&w=800&auto=format&fit=crop" alt="Cyberpunk 2099: The Movie" class="card-image">
+                        <span class="event-category-badge movies-badge">Movies</span>
+                    </div>
+                    <div class="event-info">
+                        <h3 class="event-title">Cyberpunk 2099</h3>
+                        <p class="event-date-loc">📅 Nov 02, 2024 | 📍 Starlight IMAX</p>
+                        <div class="event-details">
+                            <div class="detail-item"><span>Venue:</span> Screen 1</div>
+                            <div class="detail-item"><span>Time:</span> 21:00 - 23:45</div>
+                            <div class="detail-item"><span>Price:</span> $25</div>
+                        </div>
+                        <button type="button" class="btn btn-primary book-btn">Book Ticket</button>
+                    </div>
+                </article>
+
+                <!-- Event Card 3 -->
+                <article class="event-card" data-category="sports">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=800&auto=format&fit=crop" alt="Championship Finals" class="card-image">
+                        <span class="event-category-badge sports-badge">Sports</span>
+                    </div>
+                    <div class="event-info">
+                        <h3 class="event-title">Pro Basketball Finals</h3>
+                        <p class="event-date-loc">📅 Nov 15, 2024 | 📍 Metro City Arena</p>
+                        <div class="event-details">
+                            <div class="detail-item"><span>Venue:</span> Center Court</div>
+                            <div class="detail-item"><span>Time:</span> 18:00 - 21:00</div>
+                            <div class="detail-item"><span>Price:</span> $85</div>
+                        </div>
+                        <button type="button" class="btn btn-primary book-btn">Book Ticket</button>
+                    </div>
+                </article>
+
+                <!-- Event Card 4 -->
+                <article class="event-card" data-category="entertainment">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=800&auto=format&fit=crop" alt="The Illusionist's Dream" class="card-image">
+                        <span class="event-category-badge entertainment-badge">Entertainment</span>
+                    </div>
+                    <div class="event-info">
+                        <h3 class="event-title">The Illusionist's Dream</h3>
+                        <p class="event-date-loc">📅 Dec 05, 2024 | 📍 Velvet Theatre</p>
+                        <div class="event-details">
+                            <div class="detail-item"><span>Venue:</span> Stage B</div>
+                            <div class="detail-item"><span>Time:</span> 20:00 - 22:00</div>
+                            <div class="detail-item"><span>Price:</span> $65</div>
+                        </div>
+                        <button type="button" class="btn btn-primary book-btn">Book Ticket</button>
+                    </div>
+                </article>
+
+                <!-- Event Card 5 -->
+                <article class="event-card" data-category="concerts">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1470229722913-7c090be5c971?q=80&w=800&auto=format&fit=crop" alt="Midnight EDM Festival" class="card-image">
+                        <span class="event-category-badge concerts-badge">Concerts</span>
+                    </div>
+                    <div class="event-info">
+                        <h3 class="event-title">Midnight EDM Festival</h3>
+                        <p class="event-date-loc">📅 Dec 31, 2024 | 📍 Neon Fields</p>
+                        <div class="event-details">
+                            <div class="detail-item"><span>Venue:</span> Open Air</div>
+                            <div class="detail-item"><span>Time:</span> 22:00 - 04:00</div>
+                            <div class="detail-item"><span>Price:</span> $150</div>
+                        </div>
+                        <button type="button" class="btn btn-primary book-btn">Book Ticket</button>
+                    </div>
+                </article>
+
+                <!-- Event Card 6 -->
+                <article class="event-card" data-category="movies">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1611672585731-fa10603fb9e0?q=80&w=800&auto=format&fit=crop" alt="Velocity: Drift King" class="card-image">
+                        <span class="event-category-badge movies-badge">Movies</span>
+                    </div>
+                    <div class="event-info">
+                        <h3 class="event-title">Velocity: Drift King</h3>
+                        <p class="event-date-loc">📅 Jan 12, 2025 | 📍 Starlight IMAX</p>
+                        <div class="event-details">
+                            <div class="detail-item"><span>Venue:</span> Screen 3</div>
+                            <div class="detail-item"><span>Time:</span> 18:45 - 21:15</div>
+                            <div class="detail-item"><span>Price:</span> $20</div>
+                        </div>
+                        <button type="button" class="btn btn-primary book-btn">Book Ticket</button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Booking Section (From Level 2) -->
+        <section id="booking" class="booking-section">
+            <div class="booking-container glass-panel">
+                <h2 class="section-title">Book Your Experience</h2>
+                <p class="section-subtitle">Secure your spot at the next big event.</p>
+                
+                <form id="bookingForm" class="booking-form" action="#" method="POST" novalidate>
+                    <div class="form-group">
+                        <label for="fullName" class="form-label">Full Name</label>
+                        <input type="text" id="fullName" name="fullName" class="form-input" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" id="email" name="email" class="form-input" placeholder="Enter your email address" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="eventSelection" class="form-label">Event Selection</label>
+                        <select id="eventSelection" name="eventSelection" class="form-input select-input" required>
+                            <option value="">-- Choose an Event --</option>
+                            <option value="neon-symphony">Neon Symphony Orchestra</option>
+                            <option value="cyberpunk">Cyberpunk 2099</option>
+                            <option value="basketball">Pro Basketball Finals</option>
+                            <option value="illusionist">The Illusionist's Dream</option>
+                            <option value="edm-festival">Midnight EDM Festival</option>
+                            <option value="velocity">Velocity: Drift King</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="ticketCount" class="form-label">Ticket Count</label>
+                        <input type="number" id="ticketCount" name="ticketCount" class="form-input" min="1" max="10" placeholder="1" required>
+                    </div>
+                    <button type="submit" class="btn btn-submit">Confirm Booking</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <h2 class="section-title">Contact Us</h2>
+            <p class="section-subtitle">Need help? Reach out to our support team.</p>
+            <p class="contact-info">Email: <a href="mailto:support@vybe.com" class="contact-link">support@vybe.com</a></p>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2024 VYBE IT Solutions Internship Project. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
