@@ -1,55 +1,145 @@
 # VYBE – Event Ticket Booking System
 
-> "Find Your VYBE. Book Your Moment."
+> Find Your VYBE. Book Your Moment.
 
 ## 1. Project Overview
-VYBE is a premium, front-end event ticket booking application designed to provide users with a seamless and visually engaging way to discover and reserve tickets for upcoming entertainment experiences. Built entirely with core web technologies, this project demonstrates high-quality UI/UX design, DOM manipulation, and responsive web architecture.
 
-*Disclaimer: This is a front-end demonstration project. It does not process real payments, utilize a database, or include backend authentication.*
+VYBE is a modern and responsive Front-End Event Ticket Booking System designed to help users explore different events, view event details, select tickets, and complete a booking demonstration through an interactive interface.
+
+The project focuses on providing a premium user experience with a modern dark-themed design, smooth animations, and interactive booking functionality.
+
+**Project Type:** Front-End Web Development  
+**Internship Organization:** Sysslan IT Solutions  
+**Currency:** Indian Rupee (₹)
 
 ## 2. Internship Context
-This project was developed as a comprehensive front-end internship assignment for **Sysslan IT Solutions**. The goal was to build an event booking interface from scratch, graduating from foundational markup to a fully polished, responsive, and interactive web application without the use of external frameworks.
 
-## 3. Problem Statement
-Modern event booking platforms often suffer from cluttered interfaces, generic styling, and overwhelming navigation. The challenge was to create a modern, conversion-focused landing page and booking flow that feels cinematic and premium while remaining lightweight, accessible, and highly intuitive for the end-user.
+This project was developed as part of the Front-End Web Development Internship at Sysslan IT Solutions.
 
-## 4. Project Objectives
-* Establish a robust semantic HTML document structure.
-* Design a premium, custom UI using advanced CSS (Glassmorphism, CSS Grid, Flexbox).
-* Implement custom client-side form validation and interactive DOM elements.
-* Ensure a fully responsive layout across mobile, tablet, and desktop viewports.
-* Maintain strict adherence to web accessibility (a11y) standards.
+The project demonstrates practical knowledge of HTML, CSS, JavaScript, responsive web design, DOM manipulation, and client-side form validation.
 
-## 5. Features
-* **Dynamic Event Filtering:** Sort events by category instantly using Vanilla JavaScript.
-* **Expandable Event Details:** Smooth UI toggles to reveal venue, time, and pricing.
-* **Custom Ticket Counter:** Increment/decrement UI that prevents invalid inputs.
-* **Client-Side Form Validation:** Real-time error handling with custom UI feedback.
-* **Interactive Booking Flow:** Auto-populating form selections based on user clicks.
-* **Premium Micro-interactions:** Card lifting, image zooming, and floating 3D hero elements.
+## 3. Project Objectives
 
-## 6. Technologies Used
-* **HTML5:** Semantic architecture, accessible forms.
-* **CSS3:** Custom variables, CSS Grid, Flexbox, transitions, keyframe animations.
-* **Vanilla JavaScript (ES6+):** Event listeners, DOM traversal, form validation, Intersection Observer.
+- Create a modern event booking website.
+- Develop a responsive user interface.
+- Display events with different categories.
+- Implement interactive event filtering.
+- Provide event details and ticket selection.
+- Calculate ticket prices dynamically in INR (₹).
+- Implement client-side form validation.
+- Display booking confirmation messages.
 
-## 7. Design System
-VYBE utilizes a cinematic, dark-themed UI paired with vibrant gradients and glassmorphism to emulate a premium entertainment startup.
-* **Background:** Midnight (`#080A12`), Deep Navy (`#101426`)
-* **Accents:** Cyan (`#22D3EE`), Electric Violet (`#8B5CF6`), Purple (`#7C3AED`)
-* **Typography:** 'Outfit' (Google Fonts)
-* **Components:** Translucent glass panels (`backdrop-filter`), soft neon glows, and pill-shaped buttons.
+## 4. Key Features
 
-## 8. Project Structure
+- **Modern Homepage:** Attractive landing page with a premium dark theme.
+- **Event Categories:** Filter events by Movies, Concerts, Sports, and Entertainment.
+- **Event Details:** Expandable event information.
+- **Ticket Selection:** Interactive ticket counter.
+- **Dynamic Price Calculation:** Automatically calculates the total ticket amount in Indian Rupees (₹).
+- **Form Validation:** Validates user input before booking confirmation.
+- **Booking Confirmation:** Displays a success message after valid form submission.
+- **Responsive Design:** Supports desktop, tablet, and mobile layouts.
+- **Smooth Animations:** Includes interactive visual effects and transitions.
+
+## 5. Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website Structure |
+| CSS3 | Styling and Responsive Design |
+| JavaScript (ES6+) | Interactive Functionality |
+| Google Fonts | Typography |
+| CSS Grid | Layout Management |
+| Flexbox | Component Alignment |
+| Intersection Observer | Scroll Animations |
+
+## 6. Project Structure
+
 ```text
 VYBE-Event-Ticket-Booking/
+│
 ├── README.md
-├── Level-1/ (HTML Structure)
-├── Level-2/ (CSS Styling)
-├── Level-3/ (Event UI)
-├── Level-4/ (JavaScript Interaction)
-└── Level-5/ (Final Polish)
+│
+├── Level-1/
+│   ├── index.html
+│   └── Level-1 Screenshot.jpeg
+│
+├── Level-2/
+│   ├── index.html
+│   ├── style.css
+│   └── Level-2 Screenshot.jpeg
+│
+├── Level-3/
+│   ├── index.html
+│   ├── style.css
+│   └── assets/
+│
+├── Level-4/
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   └── Level-4 Screenshot.jpeg
+│
+└── Level-5/
     ├── index.html
     ├── style.css
     ├── script.js
-    └── assets/
+    ├── assets/
+    └── Screenshots/
+        ├── Booking Form.jpeg
+        ├── Event Cards.png
+        ├── Event Details.png
+        ├── GitHub Repo.jpeg
+        ├── Home Page -1.jpeg
+        ├── Home page-2.jpeg
+        ├── How It Works.png
+        ├── Mobile Layout.jpeg
+        ├── Success Modal.jpeg
+        ├── Tablet Layout.jpeg
+        └── Validation State.jpeg
+```
+
+## 7. How to Run the Project
+
+1. Download or extract the project ZIP file.
+2. Open the `VYBE-Event-Ticket-Booking` folder.
+3. Navigate to the `Level-5` folder.
+4. Open `index.html` using Google Chrome or another modern web browser.
+5. Explore the events and test the booking functionality.
+
+No backend installation or database configuration is required.
+
+## 8. Booking Workflow
+
+1. Explore the available events.
+2. Select an event category.
+3. View the event details.
+4. Choose the required number of tickets.
+5. Enter the name and email address.
+6. Select an event.
+7. Review the calculated total amount in ₹.
+8. Submit the booking form.
+9. View the booking confirmation message.
+
+## 9. Important Disclaimer
+
+This project is developed for educational and internship demonstration purposes.
+
+- It is a front-end-only application.
+- No real payment is processed.
+- No actual ticket reservation takes place.
+- No backend server or database is connected.
+- Booking information is not stored in a permanent database.
+- The booking confirmation is a demonstration of client-side functionality.
+
+## 10. Project Outcome
+
+VYBE demonstrates practical Front-End Web Development skills through a responsive event booking interface with interactive elements, dynamic ticket price calculation, form validation, and booking confirmation.
+
+The project helped strengthen practical knowledge of HTML5, CSS3, JavaScript, responsive layouts, and user interface development.
+
+---
+
+**Developed as part of the Front-End Web Development Internship at Sysslan IT Solutions.**
+
+© 2026 VYBE – Event Ticket Booking System.
